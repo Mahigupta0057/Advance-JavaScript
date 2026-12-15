@@ -8,6 +8,7 @@
 // 500                  Internal Server Errorwe
 // 202                  Accepted
 // 204                  No Content 
+// 304                  Not Modified
 
 
 
