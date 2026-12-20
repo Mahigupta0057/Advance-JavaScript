@@ -10,11 +10,16 @@ function getUser(id, callback) {
             id: id,
              name: "mahi" 
             };
+
+
         callback(null,user)}, 2000);
 }
 
+
+
 function getProfile(id, callback) {
     setTimeout(() => {
+        
         console.log("Profile fetched");
         const profile = {
             username: "mahi",
