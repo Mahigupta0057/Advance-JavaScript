@@ -5,10 +5,13 @@ const readStream = fs.createReadStream('input.txt',{encoding:'utf-8' });
 readStream.on('data', (chunk) => {
     console.log('Data chunk received:')
     console.log("Data:", chunk);
+
 });
+
 
 readStream.on('end', () => {
     console.log('End');
+    
 });
 
 readstream.on('error', (err) => {
