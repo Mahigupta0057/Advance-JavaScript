@@ -10,6 +10,8 @@ app.use(express.json())
 function simpleMiddleware(req, res, next){
   console.log("Simple Middleware");
   next()
+
+  
 }
 app.use((req, res, next)=>{
   console.log("Middleware");
